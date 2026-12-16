@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
 authors:
-  - name: "Ultrastable"
-title: "Ultrastable seed"
-abstract: "The code-only kernel a new autonomous system starts from: bootstrapper, tick Worker, roles, agent instructions and the loops that take it to criticality. A copy of seed/ in the Ultrastable platform."
-repository-code: "https://github.com/ultrastable/seed"
-license-url: "https://github.com/ultrastable/seed/blob/main/LICENSE"
+  - name: "Rowan Brad Quni-Gudzinas"
+title: "app-cost-controller-watches-9fcb2077cc"
+abstract: "app-cost-controller-watches-9fcb2077cc: an autonomous system started from the Ultrastable seed and run by its own managers."
+repository-code: "https://github.com/ultrastable/app-cost-controller-watches-9fcb2077cc"
+license-url: "https://github.com/ultrastable/app-cost-controller-watches-9fcb2077cc/blob/main/LICENSE"
