@@ -3,7 +3,7 @@ message: "If you use this work, please cite it as below."
 type: software
 authors:
   - name: "Rowan Brad Quni-Gudzinas"
-title: "app-cost-controller-watches-9fcb2077cc"
-abstract: "app-cost-controller-watches-9fcb2077cc: an autonomous system started from the Ultrastable seed and run by its own managers."
+title: "A cost controller that watches"
+abstract: "A cost controller that watches cloud spend and trims waste weekly. an automation that runs by itself. for personal use. it does not need to earn money. starting from nothing. a quick, simple first version"
 repository-code: "https://github.com/ultrastable/app-cost-controller-watches-9fcb2077cc"
 license-url: "https://github.com/ultrastable/app-cost-controller-watches-9fcb2077cc/blob/main/LICENSE"

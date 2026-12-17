@@ -1,9 +1,9 @@
 {
   "$schema_version": "0.1.0",
   "identity": {
-    "name": "app-cost-controller-watches-9fcb2077cc",
+    "name": "A cost controller that watches",
     "slug": "app-cost-controller-watches-9fcb2077cc",
-    "summary": "app-cost-controller-watches-9fcb2077cc: an autonomous system started from the Ultrastable seed and run by its own managers.",
+    "summary": "A cost controller that watches cloud spend and trims waste weekly. an automation that runs by itself. for personal use. it does not need to earn money. starting from nothing. a quick, simple first version",
     "repo": "ultrastable/app-cost-controller-watches-9fcb2077cc",
     "public_url": null,
     "license": "LicenseRef-Ultrastable-USL-1.0",

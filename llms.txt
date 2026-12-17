@@ -1,6 +1,6 @@
-# app-cost-controller-watches-9fcb2077cc
+# A cost controller that watches
 
-> app-cost-controller-watches-9fcb2077cc: an autonomous system started from the Ultrastable seed and run by its own managers.
+> A cost controller that watches cloud spend and trims waste weekly. an automation that runs by itself. for personal use. it does not need to earn money. starting from nothing. a quick, simple first version
 
 Every tick the system reconciles its state, takes its highest-priority item, does it, verifies it through an independent path, scores the prediction it logged and files the next improvement.
 

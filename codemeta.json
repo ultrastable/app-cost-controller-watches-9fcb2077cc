@@ -1,8 +1,8 @@
 {
  "@context": "https://w3id.org/codemeta/3.0",
  "@type": "SoftwareSourceCode",
- "name": "app-cost-controller-watches-9fcb2077cc",
- "description": "app-cost-controller-watches-9fcb2077cc: an autonomous system started from the Ultrastable seed and run by its own managers.",
+ "name": "A cost controller that watches",
+ "description": "A cost controller that watches cloud spend and trims waste weekly. an automation that runs by itself. for personal use. it does not need to earn money. starting from nothing. a quick, simple first version",
  "codeRepository": "https://github.com/ultrastable/app-cost-controller-watches-9fcb2077cc",
  "url": "https://github.com/ultrastable/app-cost-controller-watches-9fcb2077cc",
  "license": "https://github.com/ultrastable/app-cost-controller-watches-9fcb2077cc/blob/main/LICENSE",

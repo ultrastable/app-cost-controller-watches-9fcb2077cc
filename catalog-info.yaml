@@ -3,8 +3,8 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: app-cost-controller-watches-9fcb2077cc
-  title: "app-cost-controller-watches-9fcb2077cc"
-  description: "app-cost-controller-watches-9fcb2077cc: an autonomous system started from the Ultrastable seed and run by its own managers."
+  title: "A cost controller that watches"
+  description: "A cost controller that watches cloud spend and trims waste weekly. an automation that runs by itself. for personal use. it does not need to earn money. starting from nothing. a quick, simple first version"
   annotations:
     github.com/project-slug: ultrastable/app-cost-controller-watches-9fcb2077cc
     backstage.io/source-location: "url:https://github.com/ultrastable/app-cost-controller-watches-9fcb2077cc"
